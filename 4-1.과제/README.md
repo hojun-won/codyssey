@@ -5,7 +5,6 @@
 ## 프로토타입 링크
 
 - **Figma (보기 링크):** https://www.figma.com/design/mpJdSucbdrTkqtrWjBcMPp/
-- 클로드 아티팩트 (초안 제작): https://claude.ai/artifact/47YY6cQkvpC2D4rzprLWoF
 
 ## 이미지 생성 AI로 만든 화면 (9:16, 720×1280)
 
